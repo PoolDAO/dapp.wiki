@@ -1,4 +1,4 @@
-MetaMask设置
+## MetaMask设置
 
 MetaMask->设置->网络->'添加网络'：
 
@@ -12,7 +12,7 @@ ChainID ：1
 
 保存以上网络，并切换到该网络下。
 
-测试账户
+## 可用测试账户
 
 Available Accounts
 
@@ -68,4 +68,4 @@ Private Keys
 
 选择一个可用私钥，在MetaMask中导入账户。
 
-导入成功，在MetaMask上看到有余额，即可访问http://dapp.pooldao.org/ 体验。
+导入成功，在MetaMask上看到有余额，即可访问https://dapp.pooldao.org/ 体验。
