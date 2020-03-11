@@ -69,3 +69,5 @@ Private Keys
 选择一个可用私钥，在MetaMask中导入账户。
 
 导入成功，在MetaMask上看到有余额，即可访问https://dapp.pooldao.org/ 体验。
+
+**若出现连接错误的提示，请检查当前MetaMask是否已经切换到 poolDAO-alpha 网络。**
