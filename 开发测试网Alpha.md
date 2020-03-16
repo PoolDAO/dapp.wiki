@@ -13,7 +13,6 @@ ChainID ：1
 保存以上网络，并切换到该网络下。
 
 ## 可用测试账户
-
 Available Accounts
 ==================
 (0) 0xa83B65d019ab39F322d161Db93aDEEd33b45CE79 (100 ETH)
@@ -47,3 +46,8 @@ Private Keys
 导入成功，在MetaMask上看到有余额，即可访问https://dapp.pooldao.org/ 体验。
 
 **若出现连接错误的提示，请检查当前MetaMask是否已经切换到 poolDAO-alpha 网络。**
+
+## 智能合约地址
+
+Proxy: 0x260Cf0651d02f8139754194Cd3D67CAde3B36b94
+
