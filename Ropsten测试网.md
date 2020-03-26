@@ -13,5 +13,5 @@ MetaMask->设置->网络-> 切换到Ropsten网络
 
 ## 智能合约地址
 
-Proxy:  0xFA916aC8cAaB6118fA36eBB1098167606D8F23C8
+Proxy:  0xE373FAD4Ba4eB67Fd8b72A68699Bb77240811470
 
