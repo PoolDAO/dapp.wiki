@@ -10,6 +10,9 @@ MetaMask->设置->网络-> 切换到Ropsten网络
 
 领取成功后，在MetaMask上看到有余额，即可访问https://dapp.pooldao.org/ 体验。
 
+或可用以下示例Private Keys：
+
+0x67E2913B742310CEC053470D44B4D444178C7755AFD2B8BD895717EB2E304207
 
 ## 智能合约地址
 
